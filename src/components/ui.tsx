@@ -230,6 +230,37 @@ export function Sheet({
 }
 
 /** Thin progress bar. `value` is 0–1. */
+/**
+ * Progress as a row of knit stitches: worked stitches in rose, the rest faint.
+ * The app's signature detail, so it's used only where progress is shown.
+ */
+export function StitchProgress({ value, stitches = 24, className = '' }: { value: number; stitches?: number; className?: string }) {
+  const v = Math.min(1, Math.max(0, value))
+  const done = Math.round(v * stitches)
+  return (
+    <div
+      className={`grid gap-0.5 ${className}`}
+      style={{ gridTemplateColumns: `repeat(${stitches}, minmax(0, 1fr))` }}
+      role="progressbar"
+      aria-valuenow={Math.round(v * 100)}
+      aria-valuemin={0}
+      aria-valuemax={100}
+    >
+      {Array.from({ length: stitches }, (_, i) => (
+        <svg key={i} viewBox="0 0 12 12" className="block w-full" aria-hidden="true">
+          <path
+            d="M2 1.5 Q4.2 8.5 6 10.5 M10 1.5 Q7.8 8.5 6 10.5"
+            fill="none"
+            strokeWidth="1.9"
+            strokeLinecap="round"
+            className={i < done ? 'stroke-rose' : 'stroke-line'}
+          />
+        </svg>
+      ))}
+    </div>
+  )
+}
+
 export function ProgressBar({ value, className = '' }: { value: number; className?: string }) {
   const pct = Math.round(Math.min(1, Math.max(0, value)) * 100)
   return (

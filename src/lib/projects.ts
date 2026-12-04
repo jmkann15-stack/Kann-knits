@@ -4,7 +4,7 @@ import { syncReservations } from './stash'
 
 export const STATUS_LABEL: Record<ProjectStatus, string> = {
   planned: 'Planned',
-  in_progress: 'In Progress',
+  in_progress: 'In progress',
   finished: 'Finished',
 }
 
