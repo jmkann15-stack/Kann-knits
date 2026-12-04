@@ -239,7 +239,7 @@ export function StitchProgress({ value, stitches = 24, className = '' }: { value
   const done = Math.round(v * stitches)
   return (
     <div
-      className={`grid gap-0.5 ${className}`}
+      className={`grid gap-1 ${className}`}
       style={{ gridTemplateColumns: `repeat(${stitches}, minmax(0, 1fr))` }}
       role="progressbar"
       aria-valuenow={Math.round(v * 100)}
@@ -247,11 +247,11 @@ export function StitchProgress({ value, stitches = 24, className = '' }: { value
       aria-valuemax={100}
     >
       {Array.from({ length: stitches }, (_, i) => (
-        <svg key={i} viewBox="0 0 12 12" className="block w-full" aria-hidden="true">
+        <svg key={i} viewBox="0 0 12 10" className="block w-full" aria-hidden="true">
           <path
-            d="M2 1.5 Q4.2 8.5 6 10.5 M10 1.5 Q7.8 8.5 6 10.5"
+            d="M1.5 1.5 Q3.5 7 6 8.8 M10.5 1.5 Q8.5 7 6 8.8"
             fill="none"
-            strokeWidth="1.9"
+            strokeWidth="2.4"
             strokeLinecap="round"
             className={i < done ? 'stroke-rose' : 'stroke-line'}
           />

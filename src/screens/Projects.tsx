@@ -86,7 +86,7 @@ function OnTheNeedles({ p, mainCounter }: { p: Project; mainCounter?: Counter })
               <span className="ml-auto text-ink-soft tabular-nums">{Math.round(progress * 100)}%</span>
             )}
           </div>
-          {progress !== null && <StitchProgress value={progress} className="mt-3" />}
+          {progress !== null && <StitchProgress value={progress} stitches={14} className="mt-4" />}
           <Link
             to={`/projects/${p.id}/counter`}
             className="mt-5 flex min-h-14 items-center justify-center rounded-2xl bg-rose text-lg font-semibold text-white transition-[background-color,transform] active:scale-[0.98] active:bg-rose-dark"
@@ -112,7 +112,7 @@ function ProjectRow({ p, mainCounter }: { p: Project; mainCounter?: Counter }) {
         <p className="truncate text-ink-soft">{metaLine(p)}</p>
         {progress !== null && p.status !== 'finished' && (
           <div className="mt-2 flex items-center gap-3">
-            <StitchProgress value={progress} stitches={16} className="flex-1" />
+            <StitchProgress value={progress} stitches={10} className="flex-1" />
             <span className="w-10 shrink-0 text-right text-sm text-ink-soft tabular-nums">{Math.round(progress * 100)}%</span>
           </div>
         )}
