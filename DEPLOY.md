@@ -1,4 +1,4 @@
-# Deploying Kann Knits (for Jake)
+# Deploying Hand Knits (for Jake)
 
 Same setup as Kann Smoke Co.: a static site hosted free on **Cloudflare Workers** (static assets only, no server code), built from the private GitHub repo `jmkann15-stack/Kann-knits`. Every `git push` to `main` redeploys it. The live URL will be `https://kann-knits.jmkann15.workers.dev`.
 
@@ -39,7 +39,7 @@ Updating later: commit, then `git push`. Mom's app picks up the new version the 
 1. Text her the URL.
 2. **iPhone:** she must open it in **Safari**. The welcome flow shows her: Share → *Add to Home Screen* → Add.
    **Android:** Chrome shows an *Install* button (or ⋮ → *Install app*).
-3. From then on she opens **Kann Knits** from her Home Screen. It works offline.
+3. From then on she opens **Hand Knits** from her Home Screen. It works offline.
 
 Tip: install it on her phone yourself on Christmas morning, then hand it over.
 

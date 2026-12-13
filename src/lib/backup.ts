@@ -8,6 +8,7 @@ import { shareOrDownload } from './share'
 // Restoring *merges*: nothing already on the phone is deleted, and when the
 // same record exists in both places the more recently changed one wins.
 
+// Internal ID from before the rename. Kept so older backup files still restore.
 export const BACKUP_APP = 'kann-knits'
 export const BACKUP_VERSION = 1
 
@@ -114,7 +115,7 @@ export async function createBackup(): Promise<{ file: File; summary: BackupSumma
   }
   parts.push(']}}')
 
-  const file = new File(parts, `kann-knits-backup-${today()}.json`, { type: 'application/json' })
+  const file = new File(parts, `hand-knits-backup-${today()}.json`, { type: 'application/json' })
   return {
     file,
     summary: {
@@ -129,7 +130,7 @@ export async function createBackup(): Promise<{ file: File; summary: BackupSumma
 
 /** Save the backup via the Share sheet or a download. */
 export function deliverBackup(file: File): Promise<boolean> {
-  return shareOrDownload(file, 'Kann Knits backup')
+  return shareOrDownload(file, 'Hand Knits backup')
 }
 
 export async function markBackedUp(at = Date.now()) {
@@ -147,14 +148,14 @@ export async function readBackup(file: File): Promise<{ backup: BackupFile; summ
   try {
     parsed = JSON.parse(await file.text())
   } catch {
-    throw new BackupError('That file isn’t a Kann Knits backup. Look for a file named “kann-knits-backup-…”.')
+    throw new BackupError('That file isn’t a Hand Knits backup. Look for a file named “hand-knits-backup-…”.')
   }
   const b = parsed as Partial<BackupFile>
   if (!b || b.app !== BACKUP_APP || typeof b.version !== 'number' || !b.data) {
-    throw new BackupError('That file isn’t a Kann Knits backup. Look for a file named “kann-knits-backup-…”.')
+    throw new BackupError('That file isn’t a Hand Knits backup. Look for a file named “hand-knits-backup-…”.')
   }
   if (b.version > BACKUP_VERSION) {
-    throw new BackupError('This backup was made by a newer version of Kann Knits. Update the app and try again.')
+    throw new BackupError('This backup was made by a newer version of Hand Knits. Update the app and try again.')
   }
   const d = b.data
   for (const k of ['projects', 'files', 'counters', 'stash', 'designs'] as const) {

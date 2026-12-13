@@ -4,7 +4,7 @@ import { isStandalone } from '../lib/platform'
 import { setSetting } from '../lib/settings'
 import { InstallGuide } from '../components/InstallGuide'
 import { Button } from '../components/ui'
-import { HeartIcon, YarnBallArt } from '../components/Icons'
+import { HandYarnArt, HeartIcon, YarnBallArt } from '../components/Icons'
 
 type Step = 'welcome' | 0 | 1 | 2 | 'install'
 
@@ -23,8 +23,11 @@ function Welcome({ onNext }: { onNext: () => void }) {
   return (
     <div className="flex flex-1 flex-col items-center px-7 text-center">
       <div className="animate-rise mt-10" style={{ animationDelay: '0.05s' }}>
-        <YarnBallArt size={150} />
+        <HandYarnArt size={150} />
       </div>
+      <p className="animate-rise mt-2 font-serif text-2xl text-rose-dark" style={{ animationDelay: '0.12s' }}>
+        Hand Knits
+      </p>
       <h1
         className="animate-rise mt-6 text-[2.5rem] leading-[1.1] font-semibold text-rose-dark"
         style={{ animationDelay: '0.2s' }}

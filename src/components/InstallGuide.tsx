@@ -37,7 +37,7 @@ export function InstallGuide() {
   if (isStandalone()) {
     return (
       <p className="rounded-2xl bg-rose-soft p-4 text-lg">
-        You’re all set! Kann Knits is already on your Home Screen. 🎉
+        You’re all set! Hand Knits is already on your Home Screen. 🎉
       </p>
     )
   }
@@ -64,7 +64,7 @@ export function InstallGuide() {
             Tap <b>Add</b> in the top-right corner.
           </Step>
           <Step n={4}>
-            Open <b>Kann Knits</b> from your Home Screen, just like any other app.
+            Open <b>Hand Knits</b> from your Home Screen, just like any other app.
           </Step>
         </ol>
       </div>
@@ -76,7 +76,7 @@ export function InstallGuide() {
       <div className="space-y-4">
         {canPrompt && (
           <Button className="w-full" onClick={() => promptInstall()}>
-            Install Kann Knits
+            Install Hand Knits
           </Button>
         )}
         <ol className="space-y-3">
@@ -90,7 +90,7 @@ export function InstallGuide() {
             Tap <b>Install</b> or <b>Add</b>.
           </Step>
           <Step n={4}>
-            Open <b>Kann Knits</b> from your Home Screen.
+            Open <b>Hand Knits</b> from your Home Screen.
           </Step>
         </ol>
       </div>
@@ -101,11 +101,11 @@ export function InstallGuide() {
     <div className="space-y-4">
       {canPrompt && (
         <Button className="w-full" onClick={() => promptInstall()}>
-          Install Kann Knits
+          Install Hand Knits
         </Button>
       )}
       <p className="rounded-2xl border border-line bg-paper p-4 text-lg">
-        Kann Knits is made for your phone. Open this same link on your iPhone in <b>Safari</b> and you’ll see
+        Hand Knits is made for your phone. Open this same link on your iPhone in <b>Safari</b> and you’ll see
         the steps to add it to your Home Screen.
       </p>
     </div>

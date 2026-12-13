@@ -162,7 +162,7 @@ export function BackupScreen() {
       <PageHeader title="Backup" subtitle="Keep your work safe" back="/settings" />
       <div className="px-5 pb-10">
         <p className="mt-5 text-lg leading-relaxed text-ink-soft">
-          Everything in Kann Knits lives only on this phone. A backup is one file with all your projects, row counts,
+          Everything in Hand Knits lives only on this phone. A backup is one file with all your projects, row counts,
           photos and stash. Save it somewhere safe, like <b className="text-ink">Files → iCloud Drive</b>, or email it to
           yourself.
         </p>
@@ -236,7 +236,7 @@ export function BackupScreen() {
         </Card>
 
         <p className="mt-5 px-1 text-sm leading-relaxed text-ink-soft">
-          {usage && <>Kann Knits is using about {usage} on this phone. </>}
+          {usage && <>Hand Knits is using about {usage} on this phone. </>}
           {!isStandalone() &&
             'Tip: the Home Screen app and Safari keep separate copies, so back up from the one you actually use.'}
         </p>

@@ -167,6 +167,50 @@ export function YarnBallArt({ size = 160 }: { size?: number }) {
   )
 }
 
+/** The Hand Knits mark: a cupped hand holding a ball of yarn. Drawn for the cream page background. */
+export function HandYarnArt({ size = 160 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 512 512" aria-hidden="true">
+      <defs>
+        <clipPath id="hy-ball">
+          <circle cx="246" cy="222" r="112" />
+        </clipPath>
+      </defs>
+      <circle cx="246" cy="222" r="112" fill="#C97F91" />
+      <g clipPath="url(#hy-ball)" fill="none" stroke="#E7B3BF" strokeWidth="10" strokeLinecap="round">
+        <path d="M126 178 Q246 108 366 178" />
+        <path d="M126 214 Q246 144 366 214" />
+        <path d="M126 250 Q246 180 366 250" />
+        <path d="M160 330 Q205 220 310 140" />
+        <path d="M205 345 Q250 240 350 170" />
+      </g>
+      <path d="M300 120 C 340 80, 400 90, 420 130" fill="none" stroke="#C97F91" strokeWidth="11" strokeLinecap="round" />
+      <path
+        fill="#EAD8BF"
+        stroke="#FBF6EE"
+        strokeWidth="8"
+        strokeLinejoin="round"
+        d="M206 512 L206 420 C 160 400, 126 360, 112 318 L 100 270 C 94 246, 124 236, 136 258 L 156 300 C 170 326, 196 342, 230 346 C 266 350, 300 342, 322 326 L 356 270 C 368 250, 398 256, 396 282 C 404 296, 414 314, 410 334 C 418 352, 410 372, 396 382 C 380 404, 350 418, 324 424 L 324 512 Z"
+      />
+      <g fill="none" stroke="#C9A98A" strokeWidth="7" strokeLinecap="round">
+        <path d="M340 316 Q372 310 400 296" />
+        <path d="M336 348 Q372 346 408 336" />
+        <path d="M330 378 Q364 380 396 374" />
+      </g>
+    </svg>
+  )
+}
+
+/** Logo plus name, for headers. */
+export function HandKnitsMark({ size = 24, className = '' }: { size?: number; className?: string }) {
+  return (
+    <span className={`flex items-center gap-1.5 font-serif text-rose-dark ${className}`}>
+      <HandYarnArt size={size} />
+      Hand Knits
+    </span>
+  )
+}
+
 export const GridIcon = (p: P) => (
   <Base {...p}>
     <rect x="4" y="4" width="16" height="16" rx="2" />

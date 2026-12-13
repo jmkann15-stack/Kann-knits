@@ -10,7 +10,7 @@ export function InstallBanner() {
   return (
     <div className="mx-5 mt-4 flex items-center gap-2 rounded-2xl bg-rose-soft py-1 pl-4">
       <Link to="/install" className="flex min-h-12 flex-1 items-center text-lg font-semibold text-rose-dark">
-        Add Kann Knits to your Home Screen →
+        Add Hand Knits to your Home Screen →
       </Link>
       <button
         aria-label="Dismiss"

@@ -113,6 +113,7 @@ export interface Setting {
   value: unknown
 }
 
+// Internal name from before the app was called Hand Knits. Never change it: her data lives here.
 export const db = new Dexie('kann-knits') as Dexie & {
   projects: EntityTable<Project, 'id'>
   files: EntityTable<StoredFile, 'id'>

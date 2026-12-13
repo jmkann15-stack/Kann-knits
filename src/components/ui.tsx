@@ -18,8 +18,11 @@ export function PageHeader({
   subtitle,
   back,
   action,
+  eyebrow,
 }: {
   title: string
+  /** Small line above the title (the Hand Knits brand on the home screen). */
+  eyebrow?: ReactNode
   subtitle?: string
   /** true = go back in history; a string = where to go if there's no history. */
   back?: boolean | string
@@ -39,6 +42,7 @@ export function PageHeader({
           </button>
         )}
         <div className="min-w-0 flex-1 pb-1">
+          {eyebrow}
           <h1 className="line-clamp-2 text-[1.9rem] leading-tight font-semibold break-words">{title}</h1>
           {subtitle && <p className="text-ink-soft">{subtitle}</p>}
         </div>

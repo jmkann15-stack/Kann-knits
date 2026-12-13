@@ -3,7 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { db, type Counter, type Project, type ProjectStatus } from '../db'
 import { STATUS_LABEL, progressOf } from '../lib/projects'
 import { EmptyState, PageHeader, StitchProgress } from '../components/ui'
-import { GridIcon, PlusIcon, YarnBallArt, YarnIcon } from '../components/Icons'
+import { GridIcon, HandKnitsMark, PlusIcon, YarnBallArt, YarnIcon } from '../components/Icons'
 import { FileImage } from '../components/FileImage'
 import { InstallBanner } from './Tabs'
 import { BackupReminder } from './Backup'
@@ -159,6 +159,7 @@ export function ProjectsScreen() {
     <>
       <PageHeader
         title="Projects"
+        eyebrow={<HandKnitsMark size={26} className="-mb-0.5 text-lg" />}
         action={
           <Link
             to="/designs"

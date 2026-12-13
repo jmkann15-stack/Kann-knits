@@ -2,7 +2,7 @@ import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { GIFT_MESSAGE, JUST_FOR_ME } from '../config'
 import { Button, Card, PageHeader, SectionLabel, ToggleRow, inputClass } from '../components/ui'
-import { ChevronRight, TrashIcon, YarnBallArt } from '../components/Icons'
+import { ChevronRight, HandYarnArt, TrashIcon } from '../components/Icons'
 import { InstallGuide } from '../components/InstallGuide'
 import { setSetting, useSettings } from '../lib/settings'
 import { isStandalone } from '../lib/platform'
@@ -65,7 +65,7 @@ export function SettingsScreen() {
 
         <SectionLabel>About</SectionLabel>
         <Card>
-          <LinkRow to="/settings/about" label="About Kann Knits" />
+          <LinkRow to="/settings/about" label="About Hand Knits" />
         </Card>
         <p className="mt-4 px-1 text-sm text-ink-soft">
           Everything you add stays on this phone.{' '}
@@ -229,7 +229,8 @@ export function AboutScreen() {
     <>
       <PageHeader title="About" back="/settings" />
       <div className="flex flex-col items-center px-7 pt-8 pb-10 text-center">
-        <YarnBallArt size={110} />
+        <HandYarnArt size={110} />
+        <p className="mt-1 font-serif text-xl text-rose-dark">Hand Knits</p>
         <h2 className="mt-4 text-2xl font-semibold text-rose-dark">{GIFT_MESSAGE.headline}</h2>
         <div className="stitch-rule my-4 w-32" />
         <GiftNote className="text-lg leading-relaxed" />
@@ -241,7 +242,7 @@ export function AboutScreen() {
         >
           See the welcome again
         </Button>
-        <p className="mt-8 text-sm text-ink-soft">Kann Knits · Christmas 2026</p>
+        <p className="mt-8 text-sm text-ink-soft">Hand Knits · Christmas 2026</p>
       </div>
     </>
   )
@@ -253,7 +254,7 @@ export function InstallScreen() {
       <PageHeader title="Home Screen" back />
       <div className="px-5 pt-5 pb-8">
         <p className="mb-5 text-lg text-ink-soft">
-          Add Kann Knits to your Home Screen. It gets its own icon, opens full screen, and works without Wi-Fi.
+          Add Hand Knits to your Home Screen. It gets its own icon, opens full screen, and works without Wi-Fi.
         </p>
         <InstallGuide />
       </div>

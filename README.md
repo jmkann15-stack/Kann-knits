@@ -1,4 +1,4 @@
-# Kann Knits
+# Hand Knits
 
 A cozy, offline-first Progressive Web App for knitting and needlepoint: projects, a row counter, a yarn stash, and a "Made with Love" family gallery. A Christmas gift; everything stays on the phone, with no accounts or backend.
 
@@ -57,7 +57,7 @@ Reached from the **Designs** button on Projects, or from a project's page.
 
 ## Backup format (`src/lib/backup.ts`)
 
-One file, `kann-knits-backup-YYYY-MM-DD.json`:
+One file, `hand-knits-backup-YYYY-MM-DD.json`:
 
 ```json
 { "app": "kann-knits", "version": 1, "exportedAt": 1794625025559,

@@ -12,8 +12,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       injectRegister: 'auto',
       manifest: {
-        name: 'Kann Knits',
-        short_name: 'Kann Knits',
+        name: 'Hand Knits',
+        short_name: 'Hand Knits',
         description: 'Projects, row counter, stash and a family keepsake gallery for knitting and needlepoint.',
         theme_color: '#FBF6EE',
         background_color: '#FBF6EE',
