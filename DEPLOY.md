@@ -1,6 +1,6 @@
 # Deploying Hand Knits (for Jake)
 
-Same setup as Kann Smoke Co.: a static site hosted free on **Cloudflare Workers** (static assets only, no server code), built from the private GitHub repo `jmkann15-stack/Kann-knits`. Every `git push` to `main` redeploys it. The live URL will be `https://kann-knits.jmkann15.workers.dev`.
+Same setup as Kann Smoke Co.: a static site hosted free on **Cloudflare Workers** (static assets only, no server code), built from the private GitHub repo `jmkann15-stack/Kann-knits`. Every `git push` to `main` redeploys it. The live URL will be `https://hand-knits.jmkann15.workers.dev`.
 
 ## Before you deploy
 
@@ -15,7 +15,7 @@ Same setup as Kann Smoke Co.: a static site hosted free on **Cloudflare Workers*
 
 1. Create an empty **private** repo on GitHub named `Kann-knits` (no README), then push this folder to it.
 2. https://dash.cloudflare.com → **Workers & Pages → Create → Import a repository** → `Kann-knits`.
-3. Project name **`kann-knits`**. Build command `npm run build`, deploy command `npx wrangler deploy` (the defaults).
+3. Project name **`hand-knits`** (renamed from `kann-knits` in Dec 2026). Build command `npm run build`, deploy command `npx wrangler deploy` (the defaults).
 4. **Settings → Domains & Routes → workers.dev → Enable**, so the URL above works.
 
 Config that ships with the code:
